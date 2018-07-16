@@ -7,7 +7,7 @@
 Summary:       Create ansi colors by passing the open and close codes
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       0.1.0
-Release:       5%{?dist}
+Release:       6%{?dist}
 License:       MIT
 URL:           https://github.com/jonschlinkert/ansi-wrap
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -36,6 +36,9 @@ cp -pr index.js package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.1.0-6
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Mon Jan 16 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.1.0-5
 - Clean up
 
